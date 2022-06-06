@@ -1,4 +1,4 @@
-* Quick start
+* [Quick start](https://github.com/vendro-zoo/racoon/wiki/Quick-start)
 * Configuration
   * Connection
   * Pooling
