@@ -1,5 +1,5 @@
 * [Quick start](https://github.com/vendro-zoo/racoon/wiki/Quick-start)
-* Configuration
+* [Configuration](https://github.com/vendro-zoo/racoon/wiki/Configuration.md)
   * Connection
   * Pooling
   * Auto-naming

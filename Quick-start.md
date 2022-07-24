@@ -168,3 +168,26 @@ The `createQueryRacoon` method returns a `QueryRacoon` object.
 Some methods are common to every `Racoon`, such as `setParam` and `execute`
 (in this example, `execute` is implicitly called by the `mapToCustom` method),
 while others are specific to the `QueryRacoon` object, such as `mapToCustom`.
+
+## Making an insert query
+
+To perform an insert query, you can use a `InsertRacoon` object. To create one,
+you can use the `createInsertRacoon` method of `RacoonManager`:
+
+```kotlin
+fun main() {
+    // Configuration
+    // ...
+    
+    // Creating the connection
+    RacoonDen.getManager().use { rm ->
+        // Creating the query
+        val query = rm.createInsertRacoon(
+            "INSERT INTO cat (name, age, color) VALUES (:name, :age, :color)"
+        ).setParam("name", "Mimi")
+            .setParam("age", 3)
+            .setParam("color", "black")
+            .execute() // Executing the query
+    }
+}
+```
